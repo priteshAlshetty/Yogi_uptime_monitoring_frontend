@@ -1,0 +1,68 @@
+.table-container {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 1.5rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f5fa; /* match layout background */
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #2e7d32; /* ✅ Rich green header */
+  color: #ffffff;
+}
+
+thead th {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ✅ Alternating rows: white and soft green-gray */
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4fdf6; /* Soft green-tinted gray */
+}
+
+/* ✅ Hover effect on all rows */
+tbody tr:hover {
+  background-color: #e3f6ec !important; /* Gentle green tint */
+  transition: background-color 0.3s ease;
+}
+
+tbody td {
+  padding: 14px 20px;
+  font-size: 0.93rem;
+  color: #333;
+  border-bottom: 1px solid #e5e8f0;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 768px) {
+  th, td {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+}

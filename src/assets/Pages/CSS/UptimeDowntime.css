@@ -1,0 +1,135 @@
+.dashboard-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #fafafa;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.summary-section{
+    margin-block: 20px;
+}
+
+h2, h3 {
+  margin-bottom: 10px;
+}
+
+.tabledata, .summary-section {
+  width: 100%;
+  overflow-x: auto; /* key for mobile responsiveness */
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; /* allows horizontal scroll on small screens */
+}
+
+.data-table th, .data-table td {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+thead {
+  text-transform: uppercase;
+  background-color: #f1f1f1;
+}
+
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.controls label {
+  font-weight: 500;
+  flex: 1 1 200px;
+}
+
+.controls input[type="date"] ,input[type="month"],select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  flex: 1 1 150px;
+}
+
+.controls button {
+  padding: 12px 15px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+  /* flex: 1 1 auto; */
+}
+
+.controls button:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.controls button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 400px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.chart-section {
+  overflow-x: auto;
+}
+
+/* Responsive behavior for smaller screens */
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .controls label,
+  .controls input[type="date"],
+  .controls button {
+    width: 100%;
+    margin-left: 0 !important;
+  }
+
+  .chart-wrapper {
+    height: 300px;
+  }
+
+  .data-table {
+    min-width: 100%;
+    font-size: 14px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+}
+
+
+.downloadpdf{
+    margin-top: 20px;
+    border: none;
+    padding: 12px 15px;
+    background-color: #0056b3;
+    color: #ffff;
+}
+
+.downloadpdf:hover{
+    background-color: #0057b394; 
+}

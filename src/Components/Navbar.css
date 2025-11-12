@@ -1,0 +1,140 @@
+
+
+.sections{
+  display: flex;
+  flex-direction: column;  
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.sec1{
+    display: flex;
+    flex-direction: column;
+}
+
+.sec{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 23%;
+    
+}
+.sec2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.sec2 ul{
+     width: 100%;
+    display: flex;
+    flex-direction: column;
+   
+
+}
+.sec ul li{
+   display: flex;
+   justify-content: left;
+    list-style: none;
+    padding: 15px;
+    margin-left: 5px;
+    background-color: rgb(41, 25, 141);
+    color: #ffff;
+    font-size: 15px;
+    cursor: pointer;
+    margin-block: 2px;
+
+}
+
+.sec ul li:hover{
+     background-color: rgba(40, 25, 141, 0.685);
+    color: #ffff;
+}
+
+
+ul li img{
+    max-width: 15px;
+    color: aliceblue;
+    margin-right: 10px;
+}
+
+.sec3{
+    display: flex;
+    flex-direction: column;
+}
+
+.sec3 .logOut {
+width: 100%;
+}
+.sec3 .logOut button{
+width: 100%;
+}
+
+#Log-out{
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(41, 25, 141);
+    color: #ffff;
+    border: none;
+    margin-block: 10px ;
+    cursor: pointer;
+}
+
+#Log-out:hover{
+    background-color: rgba(40, 25, 141, 0.733);
+}
+.sec2 img {
+  filter: brightness(0) invert(1);
+  width: 24px;
+  height: 24px;
+}
+
+.profile{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+.profile img{width: 50%;
+ border-radius: 50%;
+}
+
+
+.profile h3{
+    margin-block: 10px;
+    color: #ffff;
+}
+
+.active_link {
+  color: white;
+  font-weight: bold;
+}
+
+.inactive_link {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.sec2 ul li img {
+  filter: brightness(0) invert(1); /* Makes black icons appear white */
+  margin-right: 8px;
+}
+
+.sec2 ul a{
+    width: 100%;
+    text-decoration: none;
+     display: flex;
+     justify-content: left;
+     align-items: center;
+}
+
+.logo {
+    width: 100%
+}
+.logo img {
+    width: 100%
+}
